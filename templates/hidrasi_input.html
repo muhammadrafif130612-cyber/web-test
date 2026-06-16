@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengukur Hidrasi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/hidrasi_input.css') }}">
+</head>
+<body>
+
+    <div class="glass-card">  
+        <h2 class="card-judul">💧 Pengukur Hidrasi</h2>
+        <p class="card-data">Masukkan data kamu untuk menghitung jumlah kebutuhan air perhari.</p>
+
+        <form action="{{ url_for('proses_hidrasi') }}" method="POST">
+            <label for="berat" class="card-input1">Berat Badan (kg): <input type="number" id="berat" name="berat_hidrasi" step="0.1" required></label><br>
+
+            <button type="submit" class="btn-submit">Hitung Hidrasi</button>
+        </form>
+
+    </div>
+
+</body>
+</html>

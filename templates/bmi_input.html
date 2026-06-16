@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator BMI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/bmi_input.css') }}">
+</head>
+<body>
+
+    <div class="glass-card">       
+            <h2 class="card-judul">🧍 Kalkulator BMI (Body Mass Index)</h2>
+            <p class="card-data">Masukkan data kamu untuk menghitung indeks massa tubuh.</p>
+
+            <form action="{{ url_for('proses_bmi') }}" method="POST">
+                <label for="berat" class="card-input1">Berat Badan (kg): <input type="number" id="berat" name="berat" step="0.1" required></label><br>
+
+                <label for="tinggi" class="card-input2">Tinggi Badan (cm): <input type="number" id="tinggi" name="tinggi" step="0.1" required></label><br>
+
+                <button type="submit" class="btn-submit">Hitung BMI</button>
+            </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+/* Reset dasar dan font bergaya modern */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Latar belakang gelap gradient ala AI */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%);
+    overflow: hidden;
+}
+
+/* Kartu Kaca Transparan (Glassmorphism) */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05); /* Transparan putih tipis */
+    backdrop-filter: blur(12px); /* Efek blur kaca */
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Garis tepi kaca halus */
+    padding: 40px 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Judul Utama */
+.card-title {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    text-shadow: 0 0 10px rgba(6, 182, 212, 0.3);
+}
+
+/* Subjudul */
+.card-subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* Wadah Tombol Vertikal */
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Jarak antar tombol */
+}
+
+/* Tombol Aksentuasi Cyan - Ungu */
+.btn-ai {
+    display: block;
+    padding: 14px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 1px;
+    border-radius: 12px;
+    /* Gradient Cyan ke Ungu */
+    background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Efek saat tombol disorot (Hover) */
+.btn-ai:hover {
+    transform: translateY(-3px); /* Tombol sedikit terangkat */
+    /* Membuat efek neon menyala lebih terang saat di-hover */
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4), 0 0 15px rgba(6, 182, 212, 0.4);
+    filter: brightness(1.1);
+}
+
+/* Efek saat tombol diklik */
+.btn-ai:active {
+    transform: translateY(-1px);
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Kebutuhan Kalori</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/kalori_input.css') }}">
+</head>
+<body>
+
+    <div class="glass-card">
+        <h2 class="card-judul">🧍 Kalkulator kalori</h2>
+        <p class="card-data">Masukkan data kamu untuk menghitung kebutuhan kalorimu.</p>
+
+        <form action="{{ url_for('proses_kalori') }}" method="POST">
+            <label for="berat" class="card-input1">Berat Badan (kg): <input type="number" id="berat" name="berat_kalori" step="0.1" required></label><br>
+
+            <label for="tinggi" class="card-input2">Tinggi Badan (cm): <input type="number" id="tinggi" name="tinggi_kalori" step="0.1" required></label><br>
+            
+            <label for="usia" class="card-input3">Usia: <input type="number" id="usia" name="usia" step="1" required></label><br>
+
+            <label class="card-input4">Jenis Kelamin:<input type="radio" id="laki" name="jenis_kelamin" value="Laki-laki" required>
+                <label for="laki">Laki-laki</label>
+
+                <input type="radio" id="perempuan" name="jenis_kelamin" value="Perempuan" required>
+                <label for="perempuan">Perempuan</label>
+            </label><br>    
+
+            <button type="submit" class="btn-submit">Hitung Kalori</button>
+        </form>
+
+    </div>
+
+</body>
+</html>

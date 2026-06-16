@@ -1,0 +1,159 @@
+/* Reset dasar dan font bergaya modern */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Latar belakang gelap gradient ala AI */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%);
+    overflow: auto;
+}
+
+/* Kartu Kaca Transparan (Glassmorphism) */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05); /* Transparan putih tipis */
+    backdrop-filter: blur(12px); /* Efek blur kaca */
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Garis tepi kaca halus */
+    padding: 40px 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Judul Utama */
+.card-judul {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    text-shadow: 0 0 10px rgba(6, 182, 212, 0.3);
+}
+
+/* Subjudul */
+.card-data {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* Tombol Aksentuasi Cyan - Ungu */
+.card-input1 {
+    display: block;
+    padding: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 1px;
+    border-radius: 12px;
+    /* Gradient Cyan ke Ungu */
+    background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Efek saat tombol disorot (Hover) */
+.card-input1:hover {
+    transform: translateY(-3px); /* Tombol sedikit terangkat */
+    /* Membuat efek neon menyala lebih terang saat di-hover */
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4), 0 0 15px rgba(6, 182, 212, 0.4);
+    filter: brightness(1.1);
+}
+
+/* Efek saat tombol diklik */
+.card-input1:active {
+    transform: translateY(-2px);
+}
+
+/* Tombol Aksentuasi Cyan - Ungu */
+.btn-submit {
+    display: block;
+    width: 100%;
+    margin: 25px  auto 0;
+    padding: 14px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 12px;
+    /* Gradient Cyan ke Ungu */
+    background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Efek saat tombol disorot (Hover) */
+.btn-submit:hover {
+    transform: translateY(-3px); /* Tombol sedikit terangkat */
+    /* Membuat efek neon menyala lebih terang saat di-hover */
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4), 0 0 15px rgba(6, 182, 212, 0.4);
+    filter: brightness(1.1);
+}
+
+/* Efek saat tombol diklik */
+.btn-submit:active {
+    transform: translateY(-1px);
+}
+
+/* Mengatur tampilan kotak input angka */
+input[type="number"] {
+    width: 30%;
+    padding: 12px 16px;
+    margin-top: 5px;
+    margin-bottom: 7px;
+    
+    /* Bikin begron gelap transparan */
+    background: rgba(0, 0, 0, 0.3); 
+    
+    /* Mengubah warna teks input jadi putih */
+    color: #ffffff; 
+    
+    /* Menghilangkan border bawaan & ganti dengan garis tipis */
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    border-radius: 8px;
+    
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Mengubah warna teks petunjuk (placeholder) biar agak redup */
+input[type="number"]::placeholder {
+    color: #94a3b8;
+}
+
+/* EFEK SAKTI: Pas kotak input diklik/diketik (Focus) */
+input[type="number"]:focus {
+    /* Border berubah jadi cyan menyala */
+    border-color: #06b6d4; 
+    
+    /* Kasih efek shadow neon glow warna cyan */
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.5); 
+    
+    background: rgba(0, 0, 0, 0.5); /* Sedikit lebih gelap pas diklik */
+}
+
+/* Menghilangkan panah naik-turun di Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Menghilangkan panah naik-turun di Firefox */
+input[type=number] {
+    -moz-appearance: textfield;
+}

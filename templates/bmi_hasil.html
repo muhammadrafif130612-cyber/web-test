@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil BMI Kamu</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/bmi_hasil.css') }}">
+</head>
+<body>
+    <div class="glass-card">
+        <h2 class="card-judul">🎉 Hasil Perhitungan BMI</h2>
+        
+        <div class="card-hasil">
+            <p><strong>{{ bmi }}</strong></p>
+            <p class="card-ket"> skor bmi kamu</p>
+        </div>
+        <p class="card-hasil2"><strong>{{ status }}</strong></p>
+
+        <div class="container-tombol">
+            <a href="{{ url_for('proses_bmi') }}" class="btn-submit">🔄 Hitung Ulang</a>
+
+            <a href="{{ url_for('halaman_utama') }}" class="btn-back">⌂</a>
+        </div>
+    </div>
+</body>
+</html>

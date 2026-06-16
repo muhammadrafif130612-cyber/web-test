@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Hidrasi Kamu</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/hidrasi_hasil.css') }}">
+</head>
+<body>
+    <div class="glass-card">
+        <h2 class="card-judul">🎉 Hasil Perhitungan Hidrasi</h2>
+
+        <div class="card-hasil">
+            <p><strong>{{ hidrasi }} L/hari</strong></p>
+            <p class="card-ket"> kebutuhan air kamu</p>
+        </div>
+
+        <div class="container-tombol">
+            <a href="{{ url_for('proses_hidrasi') }}" class="btn-submit">🔄 Hitung Ulang</a>
+
+            <a href="{{ url_for('halaman_utama') }}" class="btn-back">⌂</a>
+        </div>
+    </div>
+</body>
+</html>

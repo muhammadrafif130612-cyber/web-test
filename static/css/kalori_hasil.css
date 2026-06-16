@@ -1,0 +1,166 @@
+/* Reset dasar dan font bergaya modern */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Latar belakang gelap gradient ala AI */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%);
+    overflow: auto;
+}
+
+/* Kartu Kaca Transparan (Glassmorphism) */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05); /* Transparan putih tipis */
+    backdrop-filter: blur(12px); /* Efek blur kaca */
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Garis tepi kaca halus */
+    padding: 40px 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Judul Utama */
+.card-judul {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    text-shadow: 0 0 10px rgba(6, 182, 212, 0.3);
+}
+
+.card-ket {
+    color:rgb(173, 168, 168);
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* Tombol Aksentuasi Cyan - Ungu */
+.card-hasil {
+    display: block;
+    width: 100%;
+    margin: 25px  auto 0;
+    padding: 18px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 35px;
+    letter-spacing: 1px;
+    border-radius: 12px;
+    /* Gradient Cyan ke Ungu */
+    /*background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);*/
+    background: rgba(77, 74, 74, 0.05);
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Efek saat tombol disorot (Hover) */
+/*.card-hasil:hover {
+    transform: translateY(-3px); /* Tombol sedikit terangkat */
+    /* Membuat efek neon menyala lebih terang saat di-hover */
+    /*box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4), 0 0 15px rgba(6, 182, 212, 0.4);
+    filter: brightness(1.1);
+}
+
+/* Efek saat tombol diklik */
+.card-hasil:active {
+    transform: translateY(-2px);
+}
+
+/* Pembungkus utama agar kedua tombol sebaris */
+.container-tombol {
+    display: flex;
+    gap: 10px; /* Jarak pas di antara kedua tombol */
+    width: 100%; /* Memenuhi lebar kartu */
+    align-items: center;
+}
+
+/* Tombol Hitung Ulang mengambil 80% sisa ruang */
+.container-tombol .btn-submit {
+    flex: 8; 
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    /*width: 80%;*/
+    margin: 25px auto 0;
+    padding: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 12px;
+    /* Gradient Cyan ke Ungu */
+    background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Efek saat tombol disorot (Hover) */
+.container-tombol .btn-submit:hover {
+    transform: translateY(-3px); /* Tombol sedikit terangkat */
+    /* Membuat efek neon menyala lebih terang saat di-hover */
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4), 0 0 15px rgba(6, 182, 212, 0.4);
+    filter: brightness(1.1);
+}
+
+/* Efek saat tombol diklik */
+.container-tombol .btn-submit:active {
+    transform: translateY(-2px);
+}
+
+
+
+/* Tombol Home mengambil 20% sisa ruang */
+.container-tombol .btn-back {
+    flex: 2;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    /*width: 80%;*/
+    margin: 25px auto 0;
+    padding: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 12px;
+
+    /* Gradient Cyan ke Ungu */
+    background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.2);
+    transition: all 0.3s ease;
+
+    /* Tambahkan styling tambahan di bawah ini sesukamu, misal background warna lain */
+    background: rgba(255, 255, 255, 0.2); 
+    padding: 12px 0; /* Biar tingginya sama rata dengan tombol sebelah */
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Efek saat tombol disorot (Hover) */
+.container-tombol .btn-back:hover {
+    transform: translateY(-3px); /* Tombol sedikit terangkat */
+    /* Membuat efek neon menyala lebih terang saat di-hover */
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4), 0 0 15px rgba(6, 182, 212, 0.4);
+    filter: brightness(1.1);
+}
+
+/* Efek saat tombol diklik */
+.container-tombol .btn-back:active {
+    transform: translateY(-2px);
+}
